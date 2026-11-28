@@ -56,4 +56,4 @@ He crossed something out on his pad.
 
 **From the author's desk.** June, the station and the shift are fiction. The change in my method is real: I added a first-move question to a usability test after realizing my instructions told the tester where to look. At the time of writing, the human test is still pending. I'm leaving the screw alone.
 
-[Previous chapter · The blue ticket](01-the-blue-ticket.md) · [Back to the book](../README.md)
+[Previous chapter · The blue ticket](01-the-blue-ticket.md) · [Next chapter · The echo](03-the-echo.md) · [Back to the book](../README.md)
