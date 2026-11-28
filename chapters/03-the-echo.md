@@ -38,4 +38,4 @@ I put it in the desk drawer. Tomorrow I might need reminding what a witness cost
 
 **From the author's desk.** The station, the draw and the characters are fictional. This installment grew from a reviewer’s question: when two readings agree, do they come from independent observations? In the story, June has the most to gain from accepting the answer and is the first to correct it.
 
-[Previous chapter · The wrong side of the cart](02-the-wrong-side-of-the-cart.md) · [Back to the book](../README.md)
+[Previous chapter · The wrong side of the cart](02-the-wrong-side-of-the-cart.md) · [Next chapter · Rosa](04-rosa.md) · [Back to the book](../README.md)
