@@ -38,4 +38,4 @@ At closing time I took down my favorite headline. June folded it twice and wedge
 
 **From the author’s desk.** This opening is fiction. The blue ticket is a design question anyone can borrow: what promise does your product make on the owner’s behalf, and can the owner keep it on a bad day? No customer outcome has been measured.
 
-[Back to the book](../README.md)
+[Next chapter · The wrong side of the cart](02-the-wrong-side-of-the-cart.md) · [Back to the book](../README.md)
