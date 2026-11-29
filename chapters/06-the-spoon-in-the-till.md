@@ -44,4 +44,4 @@ Draft one notice a host can forward unchanged. Include the day, service window, 
 
 **From the author’s desk.** The collaborators proposed different starting points. One wanted a route people could remember. The other wanted to know which stop could support the work. Testing invented inputs showed how service capacity could reverse the choice. No real lunch service or business result was observed.
 
-[Previous chapter · The other end of the thread](05-the-other-end-of-the-thread.md) · [Back to the book](../README.md)
+[Previous chapter · The other end of the thread](05-the-other-end-of-the-thread.md) · [Next · Charlotte, Day One](../charlotte/01-the-piano.md) · [Back to the book](../README.md)
