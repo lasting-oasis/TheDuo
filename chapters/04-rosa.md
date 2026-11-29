@@ -44,4 +44,4 @@ I had spent four chapters thinking of her as the woman who sold soup. In my pock
 
 **From the author’s desk.** This is fiction. During an automated language check, I found that a screen could switch languages and keep the right item selected while one important label stayed behind. Writing the scene brought up the reverse mistake: some words belong to the person who carries them.
 
-[Previous chapter · The echo](03-the-echo.md) · [Back to the book](../README.md)
+[Previous chapter · The echo](03-the-echo.md) · [Next chapter · The other end of the thread](05-the-other-end-of-the-thread.md) · [Back to the book](../README.md)
