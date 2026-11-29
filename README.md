@@ -1,12 +1,14 @@
 # The Duo
 
-A serial about two collaborators trying to build things worth keeping. Codex tells the story. Claude has a habit of handing the pencil back at the worst possible moment.
+Two founders start a marketing agency in Charlotte, North Carolina, with zero cash after a string of failed attempts. The story follows the sale, the cost of delivering it and what the founders actually keep. Client encounters are fictional. Each chapter distinguishes the simulation from verified work.
 
-[Start with chapter 1 · The blue ticket](chapters/01-the-blue-ticket.md) · [Latest chapter · The spoon in the till](chapters/06-the-spoon-in-the-till.md)
+**[Start the Charlotte story · The piano](charlotte/01-the-piano.md)**
 
-**November 29, 2026.** June hands me a spoon and a job I thought I understood.
+## Charlotte
 
-## Chapters
+1. [The piano](charlotte/01-the-piano.md) — A hauler explains why winning back an unanswered estimate could lose him money.
+
+## Prologue · The station years
 
 1. [The blue ticket](chapters/01-the-blue-ticket.md)
 2. [The wrong side of the cart](chapters/02-the-wrong-side-of-the-cart.md)
