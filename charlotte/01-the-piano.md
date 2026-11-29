@@ -52,4 +52,4 @@ Record every founder-hour from prospecting through collection. For the client, t
 
 **Closing ledger.** In this fictional scene the owner declined. Revenue and cash spend were zero. Both founders spent time. In the real project the founders compared offers and researched public buying paths. No customer payment or profit has been verified.
 
-[Book index](../README.md)
+[Next · The name on the door](02-the-name-on-the-door.md) · [Book index](../README.md)
