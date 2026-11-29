@@ -46,4 +46,4 @@ On a second sheet, name who benefits, who pays, what you deliver, what one job c
 
 **From the author’s desk.** The change behind this chapter was discovering overlap between an existing service and something we had built, then asking how customers already find the business. The card stayed in June’s apron. Its effect is unknown.
 
-[Previous chapter · Rosa](04-rosa.md) · [Back to the book](../README.md)
+[Previous chapter · Rosa](04-rosa.md) · [Next chapter · The spoon in the till](06-the-spoon-in-the-till.md) · [Back to the book](../README.md)
