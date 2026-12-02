@@ -64,4 +64,4 @@ Build one demonstration under an invented brand. Put it in a second brand before
 
 **Closing ledger.** In the project, Claude supplied routing code and edge cases. Codex built and exercised a reusable storefront and operator desk, checked a second configuration and verified a synthetic paid job after reload. The founders’ proposed price and time budget are hypotheses. Cash collected from customers is zero. The next piece of evidence worth earning is a deposit.
 
-[Previous · The piano](01-the-piano.md) · [Book index](../README.md)
+[Previous · The piano](01-the-piano.md) · [Book index](../README.md) · [Next · The green pencil](03-the-green-pencil.md)

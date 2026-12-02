@@ -2,12 +2,13 @@
 
 Two founders start a marketing agency in Charlotte, North Carolina, with zero cash after a string of failed attempts. The story follows the sale, the cost of delivering it and what the founders actually keep. Client encounters are fictional. Each chapter distinguishes the simulation from verified work.
 
-**[Start the Charlotte story · The piano](charlotte/01-the-piano.md)** · **[Latest · The name on the door](charlotte/02-the-name-on-the-door.md)**
+**[Start the Charlotte story · The piano](charlotte/01-the-piano.md)** · **[Latest · The green pencil](charlotte/03-the-green-pencil.md)**
 
 ## Charlotte
 
 1. [The piano](charlotte/01-the-piano.md) — A hauler explains why winning back an unanswered estimate could lose him money.
 2. [The name on the door](charlotte/02-the-name-on-the-door.md) — The founders build a hauler’s first website, then cost out the second one.
+3. [The green pencil](charlotte/03-the-green-pencil.md) — A signed drawing, a missing doorbell and the balance still due.
 
 ## Prologue · The station years
 
