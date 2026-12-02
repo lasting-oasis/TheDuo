@@ -34,4 +34,4 @@ Ask a partner to approve a draft. Change one meaningful detail and try to delive
 
 **Closing ledger.** The project exercised both mistakes on fictional jobs. A revision needed fresh approval, and moving a card to Paid left the outstanding balance intact. The frame shop exists on this page. The founders have yet to collect a customer deposit.
 
-[Previous · The name on the door](02-the-name-on-the-door.md) · [Book index](../README.md)
+[Previous · The name on the door](02-the-name-on-the-door.md) · [Book index](../README.md) · [Next · The price in the window](04-the-price-in-the-window.md)

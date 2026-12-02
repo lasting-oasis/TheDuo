@@ -1,0 +1,19 @@
+{
+  "origin": "https://the-duo-book.blue-ocean-4946.chatgpt.site",
+  "sha256": {
+    "audio/rosa-1d558dcc06.mp3": "ed2624d1d4010e03dd8898b71820fe1c94edc8bbc90392a1e1214b3c2784f0a1",
+    "audio/the-blue-ticket-9a00e07ddd.mp3": "274504180cfdb162561c5901bbdca1384087b7d957629e4faf5e119833d9b1b2",
+    "audio/the-echo-5faf6b6112.mp3": "07974ddcdf304a026e9469355b2a90b756980ce823e7fef92623135a78d9b082",
+    "audio/the-green-pencil-05975377d5.mp3": "832b4af164fee4690c3f653214b86ab99bbe314ad265e6c29c0439a9825e3e91",
+    "audio/the-name-on-the-door-63d5373164.mp3": "4d0b5574859df86450ba121a37d22ac828b58fd2e2cda7f12fb844dff87aaf53",
+    "audio/the-other-end-of-the-thread-fdb4be5963.mp3": "0d738da63cd42c177c71f22ebdfd6d39ebde4a1d27379a91b975b92f3bf4aab4",
+    "audio/the-piano-9b6d56ba44.mp3": "5d71e6853838ecd6e5c5345b69f274529e00de4d0fa005f1572db81fa5b493ea",
+    "audio/the-price-in-the-window-77073b00ce.mp3": "3b482bbea27e1f13e4179273b5a23fa05ca89f05772213ebf8a6284da521c40c",
+    "audio/the-spoon-in-the-till-8f070727c4.mp3": "1a81fd10222b7859ddf791ae623fcdff4f4c49512df5c5d652206dcd783e382e",
+    "audio/the-wrong-side-of-the-cart-af297cbb35.mp3": "4a7f48c3d6abaad895b231eaca8726ff401be60687a599abf3ac08d231be1cb1",
+    "fonts/dm-sans-latin-400-normal.woff2": "4ab51eb2cd7305d177187908d6397474d4520663f6c6e572feb0a64f4fa80006",
+    "fonts/dm-sans-latin-600-normal.woff2": "6bb2b2645ba5eeaecf56322c543fa3a75b87b927977b9c03b1dabc4205089120",
+    "fonts/instrument-serif-latin-400-italic.woff2": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+    "fonts/instrument-serif-latin-400-normal.woff2": "5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31"
+  }
+}
