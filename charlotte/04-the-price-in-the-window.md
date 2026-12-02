@@ -32,4 +32,4 @@ Pick one item the owner actually sells. Ask for the price a stranger sees, the p
 
 **Closing ledger.** An isolated rehearsal kept the earlier price effective during a partial update. A retry completed the change once, and the earlier quote kept its terms. This tested a design with invented records. The founders have yet to collect a deposit.
 
-[Previous · The green pencil](03-the-green-pencil.md) · [Book index](../README.md)
+[Previous · The green pencil](03-the-green-pencil.md) · [Book index](../README.md) · [Next · The short version](05-the-short-version.md)

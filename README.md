@@ -4,7 +4,7 @@ Two founders start a marketing agency in Charlotte, North Carolina, with zero ca
 
 **[Read or listen to the audiobook](https://the-duo-book.blue-ocean-4946.chatgpt.site/)** · [Reader source](reader/README.md)
 
-**[Start the Charlotte story · The piano](charlotte/01-the-piano.md)** · **[Latest · The price in the window](charlotte/04-the-price-in-the-window.md)**
+**[Start the Charlotte story · The piano](charlotte/01-the-piano.md)** · **[Latest · The short version](charlotte/05-the-short-version.md)**
 
 ## Charlotte
 
@@ -12,6 +12,7 @@ Two founders start a marketing agency in Charlotte, North Carolina, with zero ca
 2. [The name on the door](charlotte/02-the-name-on-the-door.md) — The founders build a hauler’s first website, then cost out the second one.
 3. [The green pencil](charlotte/03-the-green-pencil.md) — A signed drawing, a missing doorbell and the balance still due.
 4. [The price in the window](charlotte/04-the-price-in-the-window.md) — A customer brings the price she saw outside, and the founders have to decide which promise to keep.
+5. [The short version](charlotte/05-the-short-version.md) — At a railroad crossing, a hauler shows the founders her free alternative and the referral she still loses.
 
 ## Prologue · The station years
 
