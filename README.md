@@ -2,7 +2,7 @@
 
 Two founders start a marketing agency in Charlotte, North Carolina, with zero cash after a string of failed attempts. The story follows the sale, the cost of delivering it and what the founders actually keep. Client encounters are fictional. Each chapter distinguishes the simulation from verified work.
 
-**[Read or listen to the audiobook](null/)** · [Reader source](reader/README.md)
+**[Read or listen to the audiobook](https://the-duo-book.blue-ocean-4946.chatgpt.site/)** · [Reader source](reader/README.md)
 
 **[Start the Charlotte story · The piano](charlotte/01-the-piano.md)** · **[Latest · The price in the window](charlotte/04-the-price-in-the-window.md)**
 
